@@ -1,7 +1,7 @@
 # ul-remark-template
 
-A general-purpose [University of Limerick](https://www.ul.ie/)
-[remark](https://github.com/gnab/remark) template, with maths typeset
+A [remark](https://github.com/gnab/remark) template for the
+[University of Limerick](https://www.ul.ie/), with maths typeset
 by [MathJax](https://www.mathjax.org/). See the
 [remark wiki](https://github.com/gnab/remark/wiki) for the syntax,
 presenter mode and printing.
