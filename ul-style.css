@@ -1,0 +1,138 @@
+/* Fonts */
+@import
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;700";
+@import
+  "https://fonts.googleapis.com/css2?family=Inter:ital@1";
+@import
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500";
+@import
+  "https://fonts.googleapis.com/css?family=Source+Code+Pro:400,600";
+
+/* Palette */
+:root {
+  --ul-green:          #005335;  /* primary: core colour */
+  --ul-modern-green:   #00B140;  /* primary: symbol, student-facing */
+  --ul-heritage-green: #003726;  /* primary: official communications */
+  --ul-sky:            #007DBA;  /* secondary */
+  --ul-marigold:       #FFC72C;  /* secondary */
+  --ul-munster:        #CB333B;  /* secondary */
+  --ul-salmon:         #E31C79;  /* secondary */
+  --ul-limestone:      #919D9D;  /* mono */
+  --ul-pebble:         #707372;  /* mono */
+  --ul-granite:        #505759;  /* mono */
+  --ul-slate:          #373A36;  /* mono: body text */
+  --ul-rule:           #DFE4E4;  /* hairline rules */
+}
+
+body { font-family: 'Inter', Helvetica, Arial, sans-serif; }
+.remark-slide-content { color: var(--ul-slate); }
+h1, h2, h3 { color: var(--ul-green); }
+
+/* Headings in the serif; sub-headings in Inter Bold */
+h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+h2, h3 { font-weight: 700; }
+.remark-code,
+.remark-inline-code { font-family: 'Source Code Pro', monospace; }
+
+/* Slide titles trail a hairline rule */
+.remark-slide-content:not(.center):not(.inverse) h1 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4em;
+}
+.remark-slide-content:not(.center):not(.inverse) h1::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--ul-rule);
+}
+
+/* Links */
+.remark-slide-content a,
+.remark-slide-content a:visited { color: var(--ul-sky); }
+
+/* Dark slides: Heritage Green with the wave motif in the top right */
+.inverse {
+  color: #FFFFFF;
+  background-color: var(--ul-heritage-green);
+  background-image: url("assets/wave.svg");  /* relative to this file */
+  background-repeat: no-repeat;
+  background-size: 340px 260px;
+  background-position: right -40px top -30px;
+}
+.inverse h1, .inverse h2, .inverse h3 { color: #FFFFFF; }
+/* Links on dark slides: UL Salmon, no underline */
+.inverse a, .inverse a:visited {
+  color: var(--ul-salmon);
+  text-decoration: none;
+}
+
+/* Title slide: UL logo (white version, allowed on the UL greens) */
+.title-slide .ul-logo {
+  position: absolute;
+  top: 40px;
+  left: 56px;
+  width: 240px;
+  height: auto;
+}
+.title-slide .mast-title {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  bottom: 48px;
+}
+.title-slide .mast-title h1 { margin: 6px 0 0; line-height: 1.02; }
+.title-slide p { margin: 0; }
+
+/* Small tracked label, used above a title (.eyebrow[...]) */
+.eyebrow {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ul-modern-green);
+}
+
+/* Figures: .figure[![alt text](figures/name.svg)] centres the image
+   and keeps it inside the slide; add .figure-wide on the same wrapper
+   for full width */
+.figure { display: block; text-align: center; }
+.figure img {
+  width: 80%;
+  max-height: 440px;
+  object-fit: contain;  /* shrink to fit without distorting */
+}
+.figure-wide img { width: 100%; }
+
+/* Classes you can apply to blocks with .name[ ... ] */
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; }
+/* Scoped to elements inside a slide, so slides with "class: center"
+   keep remark's own full-height centring */
+.remark-slide-content .center { display: block; text-align: center; }
+.large { font-size: 150%; }
+.small { font-size: 70%; }
+
+/* Footer from the layout template: a Heritage Green bar, like the
+   transcript's footer, with the slide number sitting inside it */
+.footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #FFFFFF;
+  background: var(--ul-heritage-green);
+}
+.remark-slide-number {
+  bottom: 8px;
+  right: 20px;
+  font-size: 13px;
+  opacity: 1;
+  color: var(--ul-limestone);
+  z-index: 1;
+}
+.inverse .remark-slide-number,
+.inverse .footer { display: none; }

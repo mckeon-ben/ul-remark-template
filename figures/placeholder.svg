@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Stand-in figure: replace with your own file in figures/ -->
+  <rect x="4" y="4" width="792" height="442" rx="8"
+        fill="#F4F6F6" stroke="#919D9D" stroke-width="3"
+        stroke-dasharray="14 10"/>
+  <text x="400" y="215" text-anchor="middle"
+        font-family="Inter, Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" fill="#707372">Figure</text>
+  <text x="400" y="262" text-anchor="middle"
+        font-family="Inter, Helvetica, Arial, sans-serif"
+        font-size="22" fill="#919D9D">figures/your-figure.svg</text>
+</svg>

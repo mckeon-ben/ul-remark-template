@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="ul-style.css">
+  <!--
+    ul-remark-template: replace the [bracketed placeholders] below and
+    delete or duplicate slides as needed. See README.md for the custom
+    classes.
+  -->
+</head>
+<body>
+<textarea id="source">
+
+class: inverse, title-slide
+title: [Talk title]
+
+<img class="ul-logo" src="assets/university-of-limerick-logo.svg"
+     alt="University of Limerick">
+
+.mast-title[
+.eyebrow[[Event, e.g. conference, seminar, group meeting]]
+
+# {{ title }}
+
+[Your name] &#x00B7; [Affiliation] &#x00B7; [Date]
+]
+
+---
+
+layout: true
+
+.footer[[Short talk title] &#x2014; [Your name]]
+
+---
+
+<!-- OUTLINE: one line per section of the talk. -->
+
+# Outline
+
+1. [Section 1]
+
+2. [Section 2]
+
+3. [Section 3]
+
+4. Summary
+
+---
+
+class: center, middle, inverse
+
+<!-- SECTION DIVIDER: a dark slide to open each section (dark slides
+     hide the footer and slide number). -->
+
+.eyebrow[Section 1]
+
+# [Section title]
+
+---
+
+<!-- TEXT: a titled slide of short points, with an optional bold
+     takeaway at the bottom. -->
+
+.eyebrow[[Section name]]
+
+# [Slide title]
+
+- [Point]
+
+- [Point]
+
+- [Point]
+
+**[Takeaway: the one sentence the audience should remember from this
+slide.]**
+
+---
+
+<!-- TWO COLUMNS: compare two things side by side, each with a
+     heading, an equation or short text, and a line of explanation. -->
+
+.eyebrow[[Section name]]
+
+# [Slide title]
+
+.columns[
+.col[
+  ### [Option A]
+
+  [One line of context]
+  $$
+  \frac{\mathrm{d}\mathbf{x}}{\mathrm{d}t} = \mathbf{f}(\mathbf{x}),
+  $$
+
+  [Explanation.]
+]
+.col[
+  ### [Option B]
+
+  [One line of context]
+  $$
+  \frac{\mathrm{d}\mathbf{x}}{\mathrm{d}s} = \mathbf{g}(\mathbf{x}),
+  $$
+
+  [How this differs from Option A.]
+]
+]
+
+**[Takeaway.]**
+
+---
+
+<!-- TEXT AND FIGURE: explanation on the left, figure on the right. -->
+
+.eyebrow[[Section name]]
+
+# [Slide title]
+
+.columns[
+.col[
+  [What the figure shows.]
+
+  [Why it matters.]
+
+  [What to look for in it.]
+]
+.col[
+  .figure.figure-wide[![[Figure description]](figures/placeholder.svg)]
+]
+]
+
+---
+
+<!-- ONE FIGURE: a large figure, a line of context and a takeaway.
+     Swap placeholder.svg for your own file in figures/. -->
+
+.eyebrow[[Section name]]
+
+.figure[![[Figure description]](figures/placeholder.svg)]
+
+[One sentence of context for the figure.]
+
+**[Takeaway: what the figure shows.]**
+
+---
+
+<!-- TWO FIGURES: two results side by side, each with a caption.
+     Delete the takeaway line to let the figures speak for
+     themselves. -->
+
+.eyebrow[[Section name]]
+
+.columns[
+.col[
+  .center[[Caption 1]]
+  .figure.figure-wide[![[Figure 1 description]](figures/placeholder.svg)]
+]
+.col[
+  .center[[Caption 2]]
+  .figure.figure-wide[![[Figure 2 description]](figures/placeholder.svg)]
+]
+]
+
+**[Takeaway: what the comparison shows.]**
+
+---
+
+<!-- EQUATIONS: introduce a model or definition, with the maths
+     displayed between short lines of text. -->
+
+.eyebrow[[Section name]]
+
+# [Slide title]
+
+[Introduce the model or definition.]
+
+$$
+  \frac{\mathrm{d}\mathbf{z}}{\mathrm{d}t} = \mathbf{f}(\mathbf{z}),
+$$
+
+where [meaning of the symbols]. Equivalently,
+
+$$
+  \mathbf{z}(t) = \mathbf{z}(0) +
+  \int_0^t \mathbf{f}(\mathbf{z}(s))\,\mathrm{d}s.
+$$
+
+[What follows from this.]
+
+---
+
+<!-- STEP BY STEP: each "--" line reveals the next part on a key
+     press (the steps share one slide number). Useful for building
+     up an argument to a question or result in bold. -->
+
+.eyebrow[[Section name]]
+
+# [Slide title]
+
+[First idea.]
+
+$$
+  \mathbf{z}_{n+1} = \mathbf{z}_n + h\,\mathbf{f}(\mathbf{z}_n).
+$$
+
+--
+
+[Second idea, building on the first.]
+
+--
+
+[Third idea.]
+
+--
+
+**[The question or result the argument leads to.]**
+
+---
+
+<!-- SUMMARY: the main messages of the talk. -->
+
+# Summary
+
+- [Main message 1]
+
+- [Main message 2]
+
+- [Main message 3]
+
+---
+
+class: center, middle, inverse
+
+# Thanks for your time!
+
+.large[Questions?]
+
+[Email] &#x00B7; [Website or repository]
+
+.small[Slideshow created using
+  <a href="http://github.com/gnab/remark">remark</a>.
+  ]
+
+</textarea>
+
+<script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
+<script>
+  var slideshow = remark.create({
+    ratio: '16:9',                 // or '4:3' (the default)
+    countIncrementalSlides: false  // "--" steps share one slide number
+  });
+
+  // Browser tab shows the title set on the title slide
+  document.title = slideshow.getSlides()[0].properties.title;
+</script>
+
+<!-- MathJax 3. It must load after remark.create() so it typesets
+     the generated slides. -->
+<script>
+  MathJax = {
+    tex: {
+      inlineMath:  [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    chtml: {
+      matchFontHeight: false,  // don't measure (fails on hidden slides)
+      scale: 1                 // same size everywhere
+    }
+  };
+</script>
+<script
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</body>
+</html>
