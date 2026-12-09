@@ -51,14 +51,20 @@ h2, h3 { font-weight: 700; }
 .remark-slide-content a,
 .remark-slide-content a:visited { color: var(--ul-sky); }
 
-/* Dark slides: Heritage Green with the wave motif in the top right */
+/* Wave motif in the top right: add "wave" to any slide's class list.
+   Dark slides include it by default */
+.wave,
 .inverse {
-  color: #FFFFFF;
-  background-color: var(--ul-heritage-green);
-  background-image: url("assets/wave.svg");  /* relative to this file */
+  background-image: url("assets/wave.svg");
   background-repeat: no-repeat;
   background-size: 340px 260px;
   background-position: right -40px top -30px;
+}
+
+/* Dark slides: Heritage Green */
+.inverse {
+  color: #FFFFFF;
+  background-color: var(--ul-heritage-green);
 }
 .inverse h1, .inverse h2, .inverse h3 { color: #FFFFFF; }
 /* Links on dark slides: UL Salmon, no underline */

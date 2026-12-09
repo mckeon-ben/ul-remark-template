@@ -38,5 +38,6 @@ These are defined in `ul-style.css`, in addition to remark's own:
 | `.figure[![alt](figures/name.svg)]` | Centered figure at 80% width |
 | `.figure.figure-wide[...]` | Figure at full width (use inside columns) |
 | `.center[...]`, `.large[...]`, `.small[...]` | Center, enlarge, shrink |
+| `class: wave` | Wave graphic in the top right |
 | `class: inverse` | Dark slide with the wave graphic |
 | `class: inverse, title-slide` | Title slide with the UL logo |
