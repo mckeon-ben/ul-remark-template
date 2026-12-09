@@ -1,10 +1,10 @@
 # ul-remark-template
 
-A general-purpose University of Limerick
-[remark](https://github.com/gnab/remark) slide template, with maths
-typeset by [MathJax](https://www.mathjax.org/). See the
-[remark wiki](https://github.com/gnab/remark/wiki) for the Markdown
-syntax, presenter mode and printing.
+A general-purpose [University of Limerick](https://www.ul.ie/)
+[remark](https://github.com/gnab/remark) template, with maths typeset
+by [MathJax](https://www.mathjax.org/). See the
+[remark wiki](https://github.com/gnab/remark/wiki) for the syntax,
+presenter mode and printing.
 
 ## Contents
 
@@ -12,7 +12,7 @@ syntax, presenter mode and printing.
 ul-remark-template/
 ├── index.html            the slides
 ├── ul-style.css          fonts, UL palette and layout classes
-├── assets/               UL logo and the wave graphic for dark slides
+├── assets/               UL logo and the wave graphic
 └── figures/
     └── placeholder.svg   stand-in figure; replace with your own
 ```
